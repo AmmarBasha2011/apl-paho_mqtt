@@ -1,0 +1,20 @@
+{
+  "name": "paho_mqtt",
+  "package": "paho-mqtt",
+  "version": "1.0.0",
+  "title": "مكتبة paho_mqtt — بروتوكول MQTT للغة APL",
+  "description": "بروتوكول MQTT. كلمات عربية للغة APL تلف حزمة paho.",
+  "entry": "paho_mqtt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "paho-mqtt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "paho_mqtt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-paho_mqtt"
+}
